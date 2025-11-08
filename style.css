@@ -1,0 +1,50 @@
+.head{
+    text-align: center;
+}
+.container {
+    background-color: black;
+    margin-left: 39%;
+    width: 23%;
+    border-radius: 16px;
+    height: 67vh;
+}
+.row{
+     display: flex;
+     justify-content: center;
+     text-align: center;
+     margin: 8px 0px;
+}
+.btn{
+    width: 66px;
+    padding: 20px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: larger;
+    font-weight: bold;
+    background-color: rgba(128, 128, 128, 0.952);
+}
+.row input {
+    border: 2px solid black;
+    border-radius: 8px;
+    width: 290px;
+    height: 6vh;
+    font-size: 20px;
+    margin-top: 1vh;
+}
+.equal {
+    padding: 6px 60px;
+    border: 2px solid black;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: large;
+    font-weight: bold;
+    background-color:  rgba(128, 128, 128, 0.952);
+}
+.devide{
+    background-color: gold;
+}
+.grey{
+    background-color:  rgba(128, 128, 128, 0.363);
+}
